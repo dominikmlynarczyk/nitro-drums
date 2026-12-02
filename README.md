@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="NitroUI × NitroDrums" width="720" /></p>
-
-# NitroDrums
+<p align="center"><img src="assets/banner.png" alt="NitroDrums" width="720" /></p>
 
 ![NitroDrums played by an agent](assets/showcase.gif)
 
