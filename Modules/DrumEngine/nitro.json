@@ -1,0 +1,12 @@
+{
+  "environment": "bare",
+  "cxxNamespace": ["app", "drumengine"],
+  "apple": {
+    "moduleName": "DrumEngine"
+  },
+  "android": {
+    "namespace": ["app", "drumengine"],
+    "cxxLibName": "DrumEngine"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}
