@@ -1,0 +1,4 @@
+{
+  "name": "NitroDrum",
+  "modules": ["Modules/*", "node_modules/nitro-ui-glass"]
+}

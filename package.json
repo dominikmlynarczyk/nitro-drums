@@ -1,0 +1,37 @@
+{
+  "name": "nitrodrum",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Modules/*"
+  ],
+  "scripts": {
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "android": "nitro-ui android",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "check": "bun run typecheck && bun run lint && bun run format:check && bun run unused && bun run dupes",
+    "unused": "fallow dead-code",
+    "dupes": "fallow dupes"
+  },
+  "dependencies": {
+    "app-drumengine": "workspace:*",
+    "nitro-ui-cli": "0.2.1",
+    "nitro-ui-core": "0.2.1",
+    "nitro-ui-glass": "0.2.1",
+    "nitro-ui-navigation": "0.2.1",
+    "nitro-ui-renderer": "0.2.1",
+    "react": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "fallow": "3.52.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "typescript": "7.0.2"
+  }
+}
