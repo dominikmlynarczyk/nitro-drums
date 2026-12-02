@@ -2,7 +2,9 @@
 
 # NitroDrums
 
-[![NitroDrums played by an agent: watch the showcase video](assets/showcase.jpg)](assets/showcase.mp4)
+![NitroDrums played by an agent](assets/showcase.gif)
+
+The preview is silent. [Download the full video with sound](assets/showcase.mp4?raw=true).
 
 A drum machine for iOS and Android. The sound engine and the sequencer are written in C++. The interface is written in React with [NitroUI](https://github.com/margelo/nitro-ui), which renders it as native platform views (UIKit on iOS, Android views on Android).
 
